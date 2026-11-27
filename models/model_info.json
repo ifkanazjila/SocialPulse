@@ -1,0 +1,23 @@
+{
+    "project_name": "SocialPulse",
+    "model": "Linear Support Vector Machine",
+    "vectorizer": "TF-IDF",
+    "best_parameters": {
+        "classifier__C": 0.5,
+        "classifier__class_weight": "balanced",
+        "tfidf__max_features": 10000,
+        "tfidf__ngram_range": [
+            1,
+            2
+        ]
+    },
+    "validation_accuracy": 0.8908507223113965,
+    "validation_macro_f1": 0.8489672364672365,
+    "test_accuracy": 0.798,
+    "test_macro_f1": 0.75180500810996,
+    "labels": [
+        "negative",
+        "neutral",
+        "positive"
+    ]
+}
